@@ -1,0 +1,534 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-image: url("img/explore.png");
+  background-size: cover;       
+  background-position: center;   
+  background-repeat: no-repeat;  
+  background-attachment: fixed;  
+  overflow-x: hidden;
+}
+
+
+.navbar {
+  width: 100%;
+  padding: 20px 60px;
+  display: flex; 
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  color: #0077c8;
+}
+
+.navbar nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #0077c8;
+  font-weight: 800;
+  
+  
+}
+.nav-btnn {
+    padding: 10px 15px;
+    border: 1px solid;
+    border-radius: 20px;
+    color: #0a3a75;
+    text-decoration: none;
+    font-weight: bolder;
+   box-shadow: 0 5px 10px rgb(27, 101, 170, 0.5);
+  
+}
+
+
+.nav-btnn:hover {
+  transform: scaleX(1.5);
+    transition: 0.5s;
+    background: #0a3a75;
+    color: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+.nav-btns button {
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+ .cards{
+      display:flex;
+      gap:16px;
+      flex-direction:row;
+      align-items:end;
+      justify-content:center;
+     position: absolute;
+      bottom: 61%;
+      right: 70%;
+      display: flex;
+      z-index: 50;
+      text-decoration: none;
+ }
+
+ 
+      .cards .card4{
+  width: 400px;
+  height: 230px;
+  
+  
+}
+
+.prom{
+  position: absolute;
+  top: 400px;
+  left: 178px;
+  color: #ffffff;
+  font-size: 33px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-decoration-line: overline;
+
+}
+.cards1{
+      display:flex;
+      gap:16px;
+      flex-direction:row;
+      align-items:end;
+      justify-content:center;
+     position: absolute;
+      bottom: 61%;
+      right: 40%;
+      display: flex;
+      z-index: 50;
+      text-decoration: none;
+ }
+
+
+
+      .cards1 .card4{
+  width: 400px;
+  height: 230px;
+      }
+
+  .loc{
+  position: relative;
+  top: 400px;
+  left: 768px;
+  color: #ffffff;
+  font-size: 33px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-decoration-line: overline;
+  
+  
+  
+}
+.rus{
+      display:flex;
+      gap:16px;
+      flex-direction:row;
+      align-items:end;
+      justify-content:center;
+     position: absolute;
+      bottom: 61%;
+      right: 10%;
+      display: flex;
+      z-index: 50;
+      text-decoration: none;
+ }
+
+      .loc1{
+         position: relative;
+         top: 363px;
+          left: 1330px;
+           color: #ffffff;
+          font-size: 33px;
+           font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+          text-decoration-line: overline;
+      }
+      .rus .card4{
+  width: 400px;
+  height: 230px;
+  
+  
+}
+
+.cards3{
+      display:flex;
+      gap:16px;
+      flex-direction:row;
+      align-items:end;
+      justify-content:center;
+     position: absolute;
+      bottom: 15%;
+      right: 70%;
+      display: flex;
+      z-index: 50;
+      text-decoration: none;
+ }
+
+      .loc2{
+         position: relative;
+         top: 783px;
+          left: 218px;
+           color: #ffffff;
+          font-size: 33px;
+           font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+          text-decoration-line: overline;
+      }
+      .cards3 .card4{
+  width: 400px;
+  height: 230px;
+      }
+
+      .cards4{
+      display:flex;
+      gap:16px;
+      flex-direction:row;
+      align-items:end;
+      justify-content:center;
+     position: absolute;
+      bottom: 15%;
+      right: 40%;
+      display: flex;
+      z-index: 50;
+      text-decoration: none;
+ }
+
+ .backph4{
+  text-decoration: none;
+ }
+
+ .card4{
+      border-radius:14px;
+      overflow:hidden;
+      box-shadow:var(--card-shadow);
+      justify-content:flex-end;
+      padding:16px;
+      color:var(--white);
+      background-size:cover;
+      background-position:center;
+      transition:transform .28s ease, box-shadow .28s ease;
+      border: 1px solid rgba(255,255,255,0.06);
+     
+    }
+    
+    .card4 a{
+      text-decoration: none;
+    }
+    .card4:hover{ 
+      transform:translateY(-8px); 
+      box-shadow:0 20px 40px rgba(2,6,23,0.5)
+    
+    }
+    .card4 small{ 
+      font-weight:600; 
+      opacity:0.95; 
+      font-size:13px; 
+      text-shadow: 0 4px 12px rgba(231, 199, 199, 0.5);
+      position: relative;
+      top: 75px;
+      color:whitesmoke;
+     
+      
+    }
+    .card4 h4{ 
+      margin:6px 0 0; 
+      font-size:25px; 
+      font-weight:800;
+       text-transform:uppercase; 
+       text-shadow:0 6px 18px rgba(0,0,0,0.45);
+       position: relative;
+       top: 10px;
+       left: 10px;
+       color: #ffffff;
+       -webkit-text-stroke: 1px rgb(124, 124, 124);
+      
+      }
+      .card4 q{
+        text-decoration: none;
+        position: relative;
+        top: 105px;
+        color: #ffffff;
+      }
+
+      .loc3{
+         position: relative;
+         top: 745px;
+          left: 768px;
+           color: #ffffff;
+          font-size: 33px;
+           font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+          text-decoration-line: overline;
+      }
+      .cards4 .card4{
+  width: 400px;
+  height: 230px;
+      }
+
+      
+      .cards5{
+      display:flex;
+      gap:16px;
+      flex-direction:row;
+      align-items:end;
+      justify-content:center;
+     position: absolute;
+      bottom: 15%;
+      right: 10%;
+      display: flex;
+      z-index: 50;
+      text-decoration: none;
+      }
+
+  
+
+      .loc5{
+         position: relative;
+         top: 710px;
+          left: 1345px;
+           color: #ffffff;
+          font-size: 33px;
+           font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+          text-decoration-line: overline;
+      }
+      .cards5 .card4{
+  width: 400px;
+  height: 230px;
+      }
+
+        .cards6{
+      display:flex;
+      gap:16px;
+      flex-direction:row;
+      align-items:end;
+      justify-content:center;
+     position: absolute;
+      bottom: -30%;
+      right: 70%;
+      display: flex;
+      z-index: 50;
+      text-decoration: none;
+      }
+
+  
+
+      .loc6{
+         position: relative;
+         top: 1120px;
+          left: 205px;
+           color: #ffffff;
+          font-size: 33px;
+           font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+          text-decoration-line: overline;
+      }
+      .cards6 .card4{
+  width: 400px;
+  height: 230px;
+      }
+
+      .cards7{
+      display:flex;
+      gap:16px;
+      flex-direction:row;
+      align-items:end;
+      justify-content:center;
+     position: absolute;
+      bottom: -30%;
+      right: 40%;
+      display: flex;
+      z-index: 50;
+      text-decoration: none;
+      }
+
+  
+
+      .loc7{
+         position: relative;
+         top:1083px;
+          left: 770px;
+           color: #ffffff;
+          font-size: 33px;
+           font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+          text-decoration-line: overline;
+      }
+      .cards7 .card4{
+  width: 400px;
+  height: 230px;
+      }
+
+        .cards8{
+      display:flex;
+      gap:16px;
+      flex-direction:row;
+      align-items:end;
+      justify-content:center;
+     position: absolute;
+      bottom: -30%;
+      right: 10%;
+      display: flex;
+      z-index: 50;
+      text-decoration: none;
+      }
+
+  
+
+      .loc8{
+         position: relative;
+         top: 1045px;
+          left: 1345px;
+           color: #ffffff;
+          font-size: 33px;
+           font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+          text-decoration-line: overline;
+      }
+      .cards8 .card4{
+  width: 400px;
+  height: 230px;
+      }
+        .cards9{
+      display:flex;
+      gap:16px;
+      flex-direction:row;
+      align-items:end;
+      justify-content:center;
+     position: absolute;
+      bottom: -70%;
+      right: 70%;
+      display: flex;
+      z-index: 50;
+      text-decoration: none;
+      }
+
+  
+
+      .loc9{
+         position: relative;
+         top: 1408px;
+          left: 200px;
+           color: #ffffff;
+          font-size: 33px;
+           font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+          text-decoration-line: overline;
+      }
+      .cards9 .card4{
+  width: 400px;
+  height: 230px;
+      }
+
+      .cards10{
+      display:flex;
+      gap:16px;
+      flex-direction:row;
+      align-items:end;
+      justify-content:center;
+     position: absolute;
+      bottom: -70%;
+      right: 40%;
+      display: flex;
+      z-index: 50;
+      text-decoration: none;
+      }
+
+  
+
+      .loc10{
+         position: relative;
+         top: 1373px;
+          left: 770px;
+           color: #ffffff;
+          font-size: 33px;
+           font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+          text-decoration-line: overline;
+      }
+      .cards10 .card4{
+  width: 400px;
+  height: 230px;
+      }
+
+         .cards11{
+      display:flex;
+      gap:16px;
+      flex-direction:row;
+      align-items:end;
+      justify-content:center;
+     position: absolute;
+      bottom: -70%;
+      right: 10%;
+      display: flex;
+      z-index: 50;
+      text-decoration: none;
+      }
+
+  
+
+      .loc11{
+         position: relative;
+         top: 1330px;
+          left: 1280px;
+           color: #ffffff;
+          font-size: 33px;
+           font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+          text-decoration-line: overline;
+      }
+      .cards11 .card4{
+  width: 400px;
+  height: 230px;
+      }
+  .sign{
+      position: absolute;
+      bottom: -90%;
+      left: 83vh;
+    padding: 10px 15px;
+    border: 1px solid;
+    border-radius: 20px;
+    color: #0a3a75;
+    text-decoration: none;
+    font-weight: bolder;
+   box-shadow: 0 5px 10px rgb(27, 101, 170, 0.5);
+   background-color: #ffffff;
+
+  font-size: 30px;
+  
+}
+
+
+.sign:hover {
+  transform: scaleX(1.5);
+    transition: 0.5s;
+    background: #0a3a75;
+    color: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+.signs button {
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.loc12{
+         position: relative;
+         top:  -50px;
+          left: 745px;
+           color: #ffffff;
+          font-size: 14px;
+           font-family: 'Arial Narrow', Arial, sans-serif;
+        
+      }
